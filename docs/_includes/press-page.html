@@ -1,0 +1,59 @@
+{%- comment -%}
+  Shared body for /press/ and /nl/pers/. The press release itself lives
+  in _includes/press/release-<lang>.md as plain Markdown so the same
+  file can be pasted into an email (see docs/README.md → "Press kit").
+{%- endcomment -%}
+{%- if page.lang == "nl" -%}{%- assign data = site.data.nl -%}{%- else -%}{%- assign data = site.data.en -%}{%- endif -%}
+{%- assign p = data.press_page -%}
+{%- assign shots = "01_greenShield:green:1320:2868,02_orangeShield:orange:1320:2868,03_redShield:red:1320:2868,04_widgets:widgets:1320:2868,05_settings:settings:1320:2868,06_watchFace:watchFace:416:496,07_watchApp:watchApp:416:496" | split: "," -%}
+{%- capture release_md -%}{% include press/release-{{ page.lang }}.md %}{%- endcapture -%}
+
+<p class="prose__lede">{{ p.intro }}</p>
+<p class="cta">
+  <a class="btn btn--primary" href="#release">{{ p.jump_release }}</a>
+  <a class="btn btn--secondary" href="#downloads">{{ p.jump_downloads }}</a>
+</p>
+
+<h2 id="facts">{{ p.facts_heading }}</h2>
+<dl class="facts">
+  {%- for f in p.facts -%}
+    <div class="facts__row"><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
+  {%- endfor -%}
+</dl>
+
+<h2 id="release">{{ p.release_heading }}</h2>
+<div class="press-release">
+  {{ release_md | markdownify }}
+</div>
+
+<h2 id="downloads">{{ p.logos_heading }}</h2>
+<p>{{ p.logos_intro }}</p>
+<ul class="press-grid press-grid--icons">
+  {%- for logo in p.logos -%}
+    {%- assign base = '/assets/press/' | append: logo.file -%}
+    <li class="press-grid__item">
+      <img src="{{ base | append: '.png' | relative_url }}" alt="{{ logo.label }}" width="120" height="120" loading="lazy" decoding="async">
+      <span class="press-grid__label">{{ logo.label }}</span>
+      <span class="press-grid__links">
+        <a href="{{ base | append: '.png' | relative_url }}" download>PNG</a>
+        <a href="{{ base | append: '.svg' | relative_url }}" download>SVG</a>
+      </span>
+    </li>
+  {%- endfor -%}
+</ul>
+
+<h2 id="screenshots">{{ p.screenshots_heading }}</h2>
+<p>{{ p.screenshots_intro }} <a href="{{ p.screenshots_other_url | relative_url }}" hreflang="{{ page.hreflang_other }}">{{ p.screenshots_other_label }}</a></p>
+<ul class="press-grid press-grid--shots">
+  {%- for s in shots -%}
+    {%- assign parts = s | split: ":" -%}
+    {%- assign alt_key = parts[1] -%}
+    {%- assign src = '/assets/screenshots/' | append: data.locale | append: '/' | append: parts[0] | append: '.png' | relative_url -%}
+    <li class="press-grid__item">
+      <a href="{{ src }}" download><img src="{{ src }}" alt="{{ data.screenshots.alt[alt_key] }}" width="{{ parts[2] }}" height="{{ parts[3] }}" loading="lazy" decoding="async"></a>
+    </li>
+  {%- endfor -%}
+</ul>
+
+<h2 id="contact">{{ p.contact_heading }}</h2>
+<p>{{ p.contact_body }} <a href="mailto:mail@fokkezb.nl">mail@fokkezb.nl</a></p>

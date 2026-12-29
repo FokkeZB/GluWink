@@ -100,6 +100,7 @@ footer:
   links:
     - { label: "Privacy", url: /nl/privacy/ }
     - { label: "Hulp", url: /nl/support/ }
+    - { label: "Pers", url: /nl/pers/ }
     - { label: "GitHub", url: "https://github.com/FokkeZB/GluWink" }
     - { label: "Licentie", url: "https://github.com/FokkeZB/GluWink/blob/main/LICENSE" }
 
@@ -161,3 +162,35 @@ not_found:
   title: "Sensor kwijt."
   body: "Die pagina staat hier niet. Ga terug naar de homepage of open een issue als je een link volgde die zou moeten werken."
   home_label: "Terug naar home"
+
+press_page:
+  meta_title: "Pers — GluWink"
+  meta_description: "Persbericht, feiten, logo's en screenshots van GluWink, de gratis app voor iPhone en Apple Watch bij diabetes type 1."
+  title: "Pers"
+  intro: "Alles wat je nodig hebt om over GluWink te schrijven: het persbericht, de belangrijkste feiten, logo's en screenshots. Vrij te gebruiken bij berichtgeving over GluWink."
+  jump_release: "Persbericht"
+  jump_downloads: "Logo's en screenshots"
+  release_heading: "Persbericht"
+  facts_heading: "Feiten"
+  facts:
+    - { label: "Naam", value: "GluWink" }
+    - { label: "Maker", value: "Fokke Zandbergen, Heerenveen" }
+    - { label: "Platforms", value: "iPhone (iOS 26 of nieuwer) en Apple Watch" }
+    - { label: "Prijs", value: "Gratis, geen in-app-aankopen, geen advertenties" }
+    - { label: "Talen", value: "Nederlands en Engels" }
+    - { label: "Gegevensbronnen", value: "Apple Gezondheid, Nightscout, LibreLinkUp, EasyView, demomodus" }
+    - { label: "Privacy", value: "Geen accounts, geen servers, geen analytics" }
+    - { label: "Broncode", value: "Openbaar op GitHub" }
+  logos_heading: "App-icoon"
+  logos_intro: "Het app-icoon is het logo van GluWink. Gebruik standaard de blauwe versie. De groene, oranje en rode versies tonen de drie statuskleuren."
+  logos:
+    - { file: "gluwink-icon", label: "Standaard (blauw)" }
+    - { file: "gluwink-icon-green", label: "Groen: alles ziet er goed uit" }
+    - { file: "gluwink-icon-orange", label: "Oranje: vraagt aandacht" }
+    - { file: "gluwink-icon-red", label: "Rood: kritiek hoog" }
+  screenshots_heading: "Screenshots"
+  screenshots_intro: "Direct uit de app, in het Nederlands. Volledige resolutie (iPhone: 1320 × 2868, Apple Watch: 416 × 496)."
+  screenshots_other_label: "Engelse screenshots"
+  screenshots_other_url: /press/#screenshots
+  contact_heading: "Contact"
+  contact_body: "Voor vragen, interviews of een demonstratie kun je contact opnemen met Fokke Zandbergen, maker van GluWink."

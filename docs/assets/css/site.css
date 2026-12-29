@@ -1014,6 +1014,38 @@ a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 3p
 .faq__item[open] summary::after { content: "−"; }
 .faq__item p { margin: 0 0 12px; color: var(--fg-soft); }
 
+/* Press kit */
+.facts { margin: 16px 0 0; border-top: 1px solid var(--line); }
+.facts__row {
+  display: grid; grid-template-columns: 1fr; gap: 2px;
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+@media (min-width: 560px) { .facts__row { grid-template-columns: 11rem 1fr; gap: 16px; } }
+.facts dt { font-weight: 600; color: var(--fg); }
+.facts dd { margin: 0; color: var(--fg-soft); }
+.press-release {
+  background: var(--bg-elev); border: 1px solid var(--line);
+  border-radius: var(--radius-lg); padding: clamp(20px, 4vw, 36px); margin: 16px 0 0;
+}
+.press-release h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.25; color: var(--fg); }
+.press-release h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 600; color: var(--fg); }
+.press-release ul { margin: 0 0 12px; padding-left: 20px; color: var(--fg-soft); }
+.press-release hr { margin: 24px 0; border: 0; border-top: 1px solid var(--line); }
+.press-release a { color: var(--brand-text); overflow-wrap: anywhere; }
+.press-grid { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 16px; }
+.press-grid--icons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.press-grid--shots { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+@media (min-width: 560px) {
+  .press-grid--icons { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .press-grid--shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.press-grid__item { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.press-grid__item img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.press-grid--icons img { max-width: 120px; border-radius: 22%; box-shadow: var(--shadow-sm); }
+.press-grid__label { font-size: 14px; color: var(--fg-soft); }
+.press-grid__links { display: flex; gap: 12px; font-size: 14px; font-weight: 600; }
+.prose .press-grid__links a { color: var(--brand-text); }
+
 /* 404 */
 .notfound { text-align: center; padding: 96px 0; max-width: 540px; margin: 0 auto; }
 .notfound__title {

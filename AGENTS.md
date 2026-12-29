@@ -756,6 +756,7 @@ The app's marketing message lives in **three surfaces** that must stay aligned. 
 | In-app home (welcome panel) | `iOS/App/en.lproj/Localizable.strings`, `iOS/App/nl.lproj/Localizable.strings` (`home.welcome.tagline %@`) | One-sentence tagline shown on first launch / empty state |
 | App Store listing | `AppStore/en-US.md`, `AppStore/nl-NL.md` | Subtitle, keywords, **promotional text** (170-char), **description** (4000-char) |
 | Marketing site | `docs/_data/en.yml`, `docs/_data/nl.yml` (+ Jekyll templates under `docs/`) | Hero copy, features section ("three things"), FAQ — should mirror the App Store description |
+| Press release | `docs/_includes/press/release-en.md`, `docs/_includes/press/release-nl.md` (+ fact sheet under `press_page` in `docs/_data/<lang>.yml`) | Launch press release shown on `/press/` and `/nl/pers/`, also mailed to press. Feature claims, data sources and the three colors must match the other surfaces |
 
 **Workflow when copy changes:**
 

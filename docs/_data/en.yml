@@ -100,6 +100,7 @@ footer:
   links:
     - { label: "Privacy", url: /privacy/ }
     - { label: "Support", url: /support/ }
+    - { label: "Press", url: /press/ }
     - { label: "GitHub", url: "https://github.com/FokkeZB/GluWink" }
     - { label: "License", url: "https://github.com/FokkeZB/GluWink/blob/main/LICENSE" }
 
@@ -161,3 +162,35 @@ not_found:
   title: "Lost a sensor."
   body: "That page isn't here. Head back to the home page or open an issue if you followed a link that should work."
   home_label: "Back to home"
+
+press_page:
+  meta_title: "Press — GluWink"
+  meta_description: "Press release, fact sheet, logos and screenshots of GluWink, the free iPhone and Apple Watch app for type 1 diabetes."
+  title: "Press"
+  intro: "Everything you need to write about GluWink: the press release, key facts, logos and screenshots. Free to use in coverage of GluWink."
+  jump_release: "Press release"
+  jump_downloads: "Logos and screenshots"
+  release_heading: "Press release"
+  facts_heading: "Fact sheet"
+  facts:
+    - { label: "Name", value: "GluWink" }
+    - { label: "Creator", value: "Fokke Zandbergen, Heerenveen, the Netherlands" }
+    - { label: "Platforms", value: "iPhone (iOS 26 or later) and Apple Watch" }
+    - { label: "Price", value: "Free, no in-app purchases, no ads" }
+    - { label: "Languages", value: "English and Dutch" }
+    - { label: "Data sources", value: "Apple Health, Nightscout, LibreLinkUp, EasyView, demo mode" }
+    - { label: "Privacy", value: "No accounts, no servers, no analytics" }
+    - { label: "Source code", value: "Public on GitHub" }
+  logos_heading: "App icon"
+  logos_intro: "The app icon is the GluWink logo. Use the blue version by default. The green, orange and red versions show the three status colors."
+  logos:
+    - { file: "gluwink-icon", label: "Default (blue)" }
+    - { file: "gluwink-icon-green", label: "Green: all clear" }
+    - { file: "gluwink-icon-orange", label: "Orange: needs attention" }
+    - { file: "gluwink-icon-red", label: "Red: critical high" }
+  screenshots_heading: "Screenshots"
+  screenshots_intro: "Captured straight from the app, in English. Full resolution (iPhone: 1320 × 2868, Apple Watch: 416 × 496)."
+  screenshots_other_label: "Dutch screenshots"
+  screenshots_other_url: /nl/pers/#screenshots
+  contact_heading: "Contact"
+  contact_body: "For questions, interviews or a demo, contact Fokke Zandbergen, creator of GluWink."
