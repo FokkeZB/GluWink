@@ -27,8 +27,8 @@ docs/
 ├── _layouts/
 │   ├── default.html                site chrome wrapper
 │   └── page.html                   prose wrapper (privacy/support)
-├── index.html · privacy.html · support.html      EN at root
-├── nl/index.html · nl/privacy.html · nl/support.html   NL under /nl/
+├── index.html · privacy.html · support.html · press.html   EN at root
+├── nl/index.html · nl/privacy.html · nl/support.html · nl/pers.html   NL under /nl/
 ├── 404.html · robots.txt
 ├── assets/
 │   ├── css/site.css                mobile-first, dark-mode aware
@@ -140,6 +140,22 @@ To flip it on launch day:
 
 That's it. The pre-launch "Coming soon" branch and the post-launch badge
 branch already exist in `_includes/cta.html`.
+
+## Press kit
+
+`/press/` (EN) and `/nl/pers/` (NL) share `_includes/press-page.html`:
+fact sheet, press release, app icon downloads and the screenshot deck.
+
+- **Press release:** `_includes/press/release-en.md` and `release-nl.md`.
+  Plain Markdown, no Liquid, so the same file can be pasted into an email.
+  The page renders it with `markdownify`.
+- **Fact sheet and labels:** `press_page` in `_data/<lang>.yml`.
+- **App icon downloads:** `assets/press/gluwink-icon{,-green,-orange,-red}.{png,svg}`,
+  copied from `icons/iOS*.{png,svg}`. Re-copy them when the icon changes.
+- **Screenshots:** reuses `assets/screenshots/<locale>/`, so no extra copy to sync.
+
+The site only lists the contact email. Don't commit a phone number. The
+repo is public, so add it to the emailed copy only.
 
 ## Screenshots
 

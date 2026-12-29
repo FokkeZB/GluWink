@@ -21,7 +21,7 @@
 #     not og:image meta tags, so this layer owns it. The exact bug #62
 #     was filed against was every page emitting an og:image pointing at
 #     /assets/og-{en,nl}.png that didn't exist on disk.
-#   - sitemap.xml has exactly six <loc> entries (the same six real pages).
+#   - sitemap.xml has exactly one <loc> entry per real page.
 #   - robots.txt points at the correct sitemap host.
 #
 # Runnable from any cwd; resolves paths relative to the repo root via
@@ -50,6 +50,8 @@ REAL_PAGES=(
   "nl/privacy/index.html"
   "support/index.html"
   "nl/support/index.html"
+  "press/index.html"
+  "nl/pers/index.html"
 )
 
 fail() { echo "FAIL: $*" >&2; exit 1; }
